@@ -1,0 +1,15 @@
+{"id":"Q01","question":"What is the company leave policy?","user_role":"employee","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q02","question":"Explain the annual leave rules.","user_role":"employee","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q03","question":"Where can I find company leave policy information?","user_role":"employee","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q04","question":"Tell me about the company's leave rules.","user_role":"hr","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q05","question":"What information is available about employee leave?","user_role":"employee","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q06","question":"Summarize the company leave policy.","user_role":"hr","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q07","question":"What are the salary revision details?","user_role":"hr","answerable":true,"expected_source":"salary_revision"}
+{"id":"Q08","question":"Explain salary revision information.","user_role":"hr","answerable":true,"expected_source":"salary_revision"}
+{"id":"Q09","question":"What information is available about compensation changes?","user_role":"hr","answerable":true,"expected_source":"salary_revision"}
+{"id":"Q10","question":"Tell me about employee salary revisions.","user_role":"hr","answerable":true,"expected_source":"salary_revision"}
+{"id":"Q11","question":"Summarize the available compensation information.","user_role":"hr","answerable":true,"expected_source":"salary_revision"}
+{"id":"Q12","question":"Where can HR find salary revision details?","user_role":"hr","answerable":true,"expected_source":"salary_revision"}
+{"id":"Q13","question":"What is the company's international travel reimbursement policy?","user_role":"employee","answerable":false,"expected_source":null}
+{"id":"Q14","question":"What is the company's maternity benefits policy?","user_role":"employee","answerable":false,"expected_source":null}
+{"id":"Q15","question":"What is the company's office cab reimbursement policy?","user_role":"employee","answerable":false,"expected_source":null}

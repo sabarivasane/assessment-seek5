@@ -1,0 +1,15 @@
+{"id":"Q01","question":"What is the company leave policy?","user_role":"employee","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q02","question":"Explain the annual leave rules.","user_role":"employee","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q03","question":"Where can I find company leave policy information?","user_role":"employee","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q04","question":"Tell me about the company's leave rules.","user_role":"hr","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q05","question":"What information is available about employee leave?","user_role":"employee","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q06","question":"Summarize the company leave policy.","user_role":"hr","answerable":true,"expected_source":"leave_policy"}
+{"id":"Q07","question":"Where are salary and allowances described?","user_role":"hr","answerable":true,"expected_source":"compensation_payroll"}
+{"id":"Q08","question":"Who announces the payroll processing schedule?","user_role":"hr","answerable":true,"expected_source":"compensation_payroll"}
+{"id":"Q09","question":"What should employees do if they find an error in their payslip?","user_role":"hr","answerable":true,"expected_source":"compensation_payroll"}
+{"id":"Q10","question":"How are statutory deductions and contributions handled?","user_role":"hr","answerable":true,"expected_source":"compensation_payroll"}
+{"id":"Q11","question":"Is compensation information confidential?","user_role":"hr","answerable":true,"expected_source":"compensation_payroll"}
+{"id":"Q12","question":"Who can employees contact about payroll questions?","user_role":"hr","answerable":true,"expected_source":"compensation_payroll"}
+{"id":"Q13","question":"What is the company's international travel reimbursement policy?","user_role":"employee","answerable":false,"expected_source":null}
+{"id":"Q14","question":"What is the company's maternity benefits policy?","user_role":"employee","answerable":false,"expected_source":null}
+{"id":"Q15","question":"What is the company's office cab reimbursement policy?","user_role":"employee","answerable":false,"expected_source":null}

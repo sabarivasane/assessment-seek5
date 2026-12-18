@@ -1,0 +1,14 @@
+Task 2 - Retrieval Evaluation Results
+
+Dataset: 10 sample questions
+Evaluation Metric: Hit Rate @3
+
+BM25: 10/10 (100%)
+Vector Search: 10/10 (100%)
+Hybrid Search (RRF): 10/10 (100%)
+Hybrid + Cross-Encoder Reranker: 10/10 (100%)
+
+Status: All four retrieval methods executed successfully.
+
+Note: These are preliminary results using sample chunks.
+Final evaluation must use the actual ingested project dataset.

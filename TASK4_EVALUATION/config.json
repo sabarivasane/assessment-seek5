@@ -1,0 +1,12 @@
+{
+  "config_A": {
+    "name": "Baseline Retrieval",
+    "top_k": 3,
+    "reranking": false
+  },
+  "config_B": {
+    "name": "Improved Retrieval",
+    "top_k": 5,
+    "reranking": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+    "input_files\\excel\\sample_sales.xlsx": {
+        "file_hash": "75d0566f3f7a1791486e39ac7a75e502f8b60631b3a7dbb9fbeb239d5de39bde",
+        "metadata": {
+            "file_name": "sample_sales.xlsx",
+            "file_extension": ".xlsx",
+            "file_size": 5246,
+            "created_at": "2026-12-18T09:32:00.668435",
+            "modified_at": "2026-12-18T10:03:29.604128"
+        },
+        "indexed_at": "2026-12-18T04:33:42.445124+00:00"
+    },
+    "input_files\\pdf\\sample_policy.pdf": {
+        "file_hash": "7ea68630145814ddb1889a15dd5b0909c9b6dab7361d09b8a824bb0b638b16e3",
+        "metadata": {
+            "file_name": "sample_policy.pdf",
+            "file_extension": ".pdf",
+            "file_size": 2219,
+            "created_at": "2026-12-18T09:32:09.746169",
+            "modified_at": "2026-12-18T09:29:16.264369"
+        },
+        "indexed_at": "2026-12-18T04:36:43.947145+00:00"
+    },
+    "input_files\\docx\\sample_employee_training.docx": {
+        "file_hash": "0d6d5dff2bf441533cc5dcbfe81f6e3323ea77ce52b9bbc03b822fd2e6e5afee",
+        "metadata": {
+            "file_name": "sample_employee_training.docx",
+            "file_extension": ".docx",
+            "file_size": 36818,
+            "created_at": "2026-12-18T09:31:40.666445",
+            "modified_at": "2026-12-18T09:29:03.194776"
+        },
+        "indexed_at": "2026-12-18T04:36:43.974579+00:00"
+    }
+}
